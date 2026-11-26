@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://barbeariamarcelodias.vercel.app/sitemap.xml
